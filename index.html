@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vikas Bharathy | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">VB.</div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <p class="hero-greeting">Hello, I'm</p>
+                <h1 class="hero-name">Vikas Bharathy</h1>
+                <h2 class="hero-title">Web Developer &amp; Designer</h2>
+                <p class="hero-desc">
+                    I craft responsive, user-centric web experiences with clean code 
+                    and modern design. Passionate about turning ideas into digital reality.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+                <div class="hero-social">
+                    <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-img-wrapper">
+                    <img src="./vikas.jpg" alt="Vikas Bharathy" onerror="this.style.display='none';document.getElementById('heroPlaceholder').style.display='flex'">
+                    <div id="heroPlaceholder" class="hero-placeholder">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="section-container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="about-img-wrapper">
+                        <img src="./about.jpg" alt="About Vikas" onerror="this.style.display='none';document.getElementById('aboutPlaceholder').style.display='flex'">
+                        <div id="aboutPlaceholder" class="about-placeholder">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <p>
+                        I'm a passionate web developer with a keen eye for design and a 
+                        commitment to building seamless digital experiences. I specialize 
+                        in crafting responsive, accessible, and performant websites using 
+                        modern technologies.
+                    </p>
+                    <p>
+                        With a strong foundation in both frontend and backend development, 
+                        I bring ideas to life from concept to deployment. I believe in 
+                        writing clean, maintainable code and continuously learning new 
+                        technologies to stay at the cutting edge.
+                    </p>
+                    <div class="about-details">
+                        <div class="detail">
+                            <span class="detail-label">Name</span>
+                            <span class="detail-value">Vikas Bharathy</span>
+                        </div>
+                        <div class="detail">
+                            <span class="detail-label">Email</span>
+                            <span class="detail-value">vikas@example.com</span>
+                        </div>
+                        <div class="detail">
+                            <span class="detail-label">Location</span>
+                            <span class="detail-value">India</span>
+                        </div>
+                        <div class="detail">
+                            <span class="detail-label">Availability</span>
+                            <span class="detail-value">Open to opportunities</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-education">
+                <h3 class="sub-title">Education</h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <div class="timeline-content">
+                            <h4>Bachelor of Technology in Computer Science</h4>
+                            <p class="timeline-institution">University Name</p>
+                            <p class="timeline-year">2022 - 2026</p>
+                            <p>Relevant coursework: Data Structures, Web Development, Database Management, Software Engineering.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon"><i class="fa-solid fa-school"></i></div>
+                        <div class="timeline-content">
+                            <h4>Higher Secondary Education</h4>
+                            <p class="timeline-institution">School Name</p>
+                            <p class="timeline-year">2020 - 2022</p>
+                            <p>Science stream with Computer Science as elective.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-experience">
+                <h3 class="sub-title">Professional Experience</h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-icon"><i class="fa-solid fa-briefcase"></i></div>
+                        <div class="timeline-content">
+                            <h4>Web Development Intern</h4>
+                            <p class="timeline-institution">Prodigy InfoTech</p>
+                            <p class="timeline-year">2025 - Present</p>
+                            <p>Developing responsive web applications, collaborating on frontend architecture, and implementing modern UI/UX practices.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon"><i class="fa-solid fa-code"></i></div>
+                        <div class="timeline-content">
+                            <h4>Freelance Web Developer</h4>
+                            <p class="timeline-institution">Self-Employed</p>
+                            <p class="timeline-year">2024 - Present</p>
+                            <p>Built custom websites for small businesses, focusing on responsive design, performance optimization, and client satisfaction.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="section-container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-img">
+                        <i class="fa-solid fa-store"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>FarmFresh Marketplace</h3>
+                        <p>A responsive e-commerce platform connecting local farmers with consumers, featuring product listings, cart functionality, and a clean UI.</p>
+                        <div class="project-tags">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" aria-label="Live Demo"><i class="fa-solid fa-link"></i> Live</a>
+                            <a href="#" aria-label="Source Code"><i class="fa-brands fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img">
+                        <i class="fa-solid fa-gamepad"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Tic-Tac-Toe Game</h3>
+                        <p>An interactive tic-tac-toe game with Player vs Player and Player vs AI modes, featuring an unbeatable Minimax algorithm.</p>
+                        <div class="project-tags">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" aria-label="Live Demo"><i class="fa-solid fa-link"></i> Live</a>
+                            <a href="#" aria-label="Source Code"><i class="fa-brands fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img">
+                        <i class="fa-solid fa-cloud-sun"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Weather Dashboard</h3>
+                        <p>A real-time weather dashboard that fetches live weather data, displays forecasts, and provides location-based weather updates.</p>
+                        <div class="project-tags">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" aria-label="Live Demo"><i class="fa-solid fa-link"></i> Live</a>
+                            <a href="#" aria-label="Source Code"><i class="fa-brands fa-github"></i> Code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="section-container">
+            <h2 class="section-title">Skills &amp; Technologies</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3><i class="fa-solid fa-laptop-code"></i> Frontend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item"><span>HTML5</span><div class="skill-bar"><div class="skill-fill" style="width:95%"></div></div></div>
+                        <div class="skill-item"><span>CSS3</span><div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div></div>
+                        <div class="skill-item"><span>JavaScript</span><div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div></div>
+                        <div class="skill-item"><span>React</span><div class="skill-bar"><div class="skill-fill" style="width:70%"></div></div></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fa-solid fa-server"></i> Backend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item"><span>Node.js</span><div class="skill-bar"><div class="skill-fill" style="width:75%"></div></div></div>
+                        <div class="skill-item"><span>Python</span><div class="skill-bar"><div class="skill-fill" style="width:70%"></div></div></div>
+                        <div class="skill-item"><span>SQL</span><div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fa-solid fa-toolbox"></i> Tools</h3>
+                    <div class="skill-items">
+                        <div class="skill-item"><span>Git &amp; GitHub</span><div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div></div>
+                        <div class="skill-item"><span>VS Code</span><div class="skill-bar"><div class="skill-fill" style="width:95%"></div></div></div>
+                        <div class="skill-item"><span>Figma</span><div class="skill-bar"><div class="skill-fill" style="width:65%"></div></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="section-container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-sub">Have a project in mind? Let's work together.</p>
+            <div class="contact-content">
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <input type="text" placeholder="Subject">
+                    <textarea rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>vikas@example.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>India</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2026 Vikas Bharathy. All rights reserved.</p>
+            <div class="footer-social">
+                <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
